@@ -1,0 +1,12 @@
+﻿/public/
+/vendor/
+/app/
+/conf/
+/logs/
+/uploads/
+wp-cli.yml
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

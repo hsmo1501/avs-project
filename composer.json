@@ -1,0 +1,33 @@
+{
+    "name": "wp-vip/site",
+    "require": {
+        "johnpbloch/wordpress": "^6.5",
+        "wpackagist-plugin/elementor": "^4.1",
+        "wpackagist-plugin/wordpress-seo": "^27.7",
+        "wpackagist-plugin/polylang": "^3.8",
+        "wpackagist-plugin/connect-polylang-elementor": "^2.5",
+        "wpackagist-theme/hello-elementor": "^3.4"
+    },
+    "require-dev": {
+        "inpsyde/vip-composer-plugin": "^2.0"
+    },
+    "extra": {
+        "wordpress-install-dir": "public",
+        "installer-paths": {
+            "vip/plugins/{$name}/": ["type:wordpress-plugin"],
+            "vip/themes/{$name}/": ["type:wordpress-theme"]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "johnpbloch/wordpress-core-installer": true,
+            "inpsyde/vip-composer-plugin": true,
+            "composer/installers": true
+        }
+    },
+    "repositories": [{
+        "name": "wpackagist",
+        "type": "composer",
+        "url": "https://wpackagist.org"
+    }]
+}
